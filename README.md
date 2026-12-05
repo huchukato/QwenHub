@@ -18,6 +18,8 @@
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
 </p>
 
+[![Join the ForgeHub Discord](https://discord.com/api/guilds/1578889783093231737/widget.png?style=banner2)](https://discord.gg/kFJ26Hvazm)
+
 ---
 
 **QwenHub** is a standalone desktop chat app that turns natural language into images and videos through the [Livepeer Agent](https://agent.livepeer.org) network.
